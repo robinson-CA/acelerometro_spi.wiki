@@ -78,7 +78,7 @@ Este estado en flanco de subida, se realiza para leer los datos que llegan de mi
 
 ## Diagrama
 
-![imagen2](https://user-images.githubusercontent.com/14295760/30022943-2b31ea60-9133-11e7-8ebd-f5efb8de9b40.png)
+![in2](https://user-images.githubusercontent.com/14295760/30022943-2b31ea60-9133-11e7-8ebd-f5efb8de9b40.png)
 
 \begin{figure}[H]
 
