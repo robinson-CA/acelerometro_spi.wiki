@@ -79,6 +79,7 @@ Este estado en flanco de subida, se realiza para leer los datos que llegan de mi
 ## Diagrama
 
 https://github.com/robinson-CA/Style-and-Template-for-Preprints-arXiv-bio-arXiv-/blob/master/d2.PNG
+
 \begin{figure}[H]
 
 \includegraphics[scale=0.5]{3.png}
