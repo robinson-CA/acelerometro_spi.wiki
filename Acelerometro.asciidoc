@@ -80,7 +80,7 @@ Este estado en flanco de subida, se realiza para leer los datos que llegan de mi
 ## Diagrama
 image::https://user-images.githubusercontent.com/31463503/61971213-257da780-afa4-11e9-93a6-6dd0bb64d7fe.png[12]
 image::https://user-images.githubusercontent.com/31463503/61971213-257da780-afa4-11e9-93a6-6dd0bb64d7fe.png[2]
-image::https://user-images.githubusercontent.com/31463503/61971213-257da780-afa4-11e9-93a6-6dd0bb64d7fe.png[3]
+image::https://user-images.githubusercontent.com/31463503/61971549-f61b6a80-afa4-11e9-9057-53c202a9b019.png[3]
 image::https://user-images.githubusercontent.com/31463503/61971213-257da780-afa4-11e9-93a6-6dd0bb64d7fe.png[4]
 image::https://user-images.githubusercontent.com/31463503/61971213-257da780-afa4-11e9-93a6-6dd0bb64d7fe.png[5]
 
