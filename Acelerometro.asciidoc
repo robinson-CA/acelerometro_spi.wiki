@@ -1,6 +1,6 @@
 Welcome to the acelerometro_spi wiki!
 
-##Especificaciones
+**Especificaciones
 
 Se desea crear un protocolo de comunicación que sea capaz de comunicarse con un acelerómetro, para esto las siguientes especificaciones.
 
@@ -8,7 +8,7 @@ El protocolo SPI master que se implementa tendrá cuatro cables los cuales será
 
 
 
-###clk: Es el reloj trasmitido por la FPGA($100\ MHz$), el cual debe llegar a una librería capas de disminuir la frecuencia y distribuirla por otra salida.
+***clk: Es el reloj trasmitido por la FPGA($100\ MHz$), el cual debe llegar a una librería capas de disminuir la frecuencia y distribuirla por otra salida.
 \subsection{Miso} Se debe usar para una comunicación serial, donde el acelerómetro se comunicara con el protocolo spi.
 \subsection{Mosi} Se debe usar para una comunicación del protocolo spi al acelerómetro de forma serial. Este canal es empleado para trasmitir las instrucciones $(Escritura\ 0X0A\ y\ lectura\ 0X0B)$  y las direcciones $(registro_x\ 0X0F,\ registro_y\ 0X11\ y \ registro_y\ 0X13)$respectivamente en este orden, cada una de un byte.
 
