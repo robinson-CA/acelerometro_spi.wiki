@@ -84,48 +84,7 @@ image::https://user-images.githubusercontent.com/31463503/61971549-f61b6a80-afa4
 image::https://user-images.githubusercontent.com/31463503/61971213-257da780-afa4-11e9-93a6-6dd0bb64d7fe.png[4]
 image::https://user-images.githubusercontent.com/31463503/61971649-367ae880-afa5-11e9-9df4-b297319fe77e.PNG[5]
 image::https://user-images.githubusercontent.com/31463503/61972022-1dbf0280-afa6-11e9-9aae-3ab6b3f4c64e.png[73]
-
-\begin{figure}[H]
-
-\includegraphics[scale=0.5]{3.png}
-\caption{diagrama funcional spi}
-\label{imagen 1}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\includegraphics[scale=0.5]{d2.PNG}
-\caption{Caja Negra}
-\label{imagen 1}
-\end{figure}
-
-
-\begin{figure}[H]
-\centering
-\includegraphics[scale=0.5]{D.png}
-\caption{diagrama funcional con memoria}
-\label{imagen 1}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\includegraphics[scale=0.65]{d1.PNG}
-\caption{Diagrama de estados}
-\label{imagen 1}
-\end{figure}
+image::https://user-images.githubusercontent.com/31463503/61972204-9d4cd180-afa6-11e9-9c66-c3612ea2da67.png[8]
 
 
 
-\begin{figure}[H]
-
-\includegraphics[scale=0.5]{1.png}
-\caption{Registro de desplazamiento}
-\label{imagen 1}
-\end{figure}
-
-\begin{figure}[H]
-
-\includegraphics[scale=1]{DIV (1).png}
-\caption{Divisor}
-\label{imagen 1}
-\end{figure}
