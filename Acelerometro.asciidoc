@@ -8,26 +8,26 @@ El protocolo SPI master que se implementa tendrá cuatro cables los cuales será
 
 
 
-***clk: Es el reloj trasmitido por la FPGA($100\ MHz$), el cual debe llegar a una librería capas de disminuir la frecuencia y distribuirla por otra salida.
+clk: Es el reloj trasmitido por la FPGA($100\ MHz$), el cual debe llegar a una librería capas de disminuir la frecuencia y distribuirla por otra salida.
 \subsection{Miso} Se debe usar para una comunicación serial, donde el acelerómetro se comunicara con el protocolo spi.
 \subsection{Mosi} Se debe usar para una comunicación del protocolo spi al acelerómetro de forma serial. Este canal es empleado para trasmitir las instrucciones $(Escritura\ 0X0A\ y\ lectura\ 0X0B)$  y las direcciones $(registro_x\ 0X0F,\ registro_y\ 0X11\ y \ registro_y\ 0X13)$respectivamente en este orden, cada una de un byte.
 
 Las instrucciones empleadas 
-\subsection{CS} Es una linea de habilitación de puerto serie y esta controlada por el maestro spi, en donde el estado bajo significa el comienzo de la trasmisión  acelerómetro y el modo alto finaliza la  trasmisión, este $CS$ corresponde al que el maestro SPI envía al acelerómetro.
+Es una linea de habilitación de puerto serie y esta controlada por el maestro spi, en donde el estado bajo significa el comienzo de la trasmisión  acelerómetro y el modo alto finaliza la  trasmisión, este $CS$ corresponde al que el maestro SPI envía al acelerómetro.
 
-\subsection{Dout} Es el dato almacenado por la comunicación con miso, este dato debe ser de 8 bit, el llevara la información del dada del acelerómetro al protocolo spi y del protocolo spi a una memoria. 
+Dout Es el dato almacenado por la comunicación con miso, este dato debe ser de 8 bit, el llevara la información del dada del acelerómetro al protocolo spi y del protocolo spi a una memoria. 
 
-\subsection{Sclk} Se emplea para sincronizar la comunicación que para el caso del acelerómetro debe ser tener una frecuencia menor a $8\ MHz$.
+Sclk Se emplea para sincronizar la comunicación que para el caso del acelerómetro debe ser tener una frecuencia menor a $8\ MHz$.
 
-\subsection{Memoria} Se debe usar una memoria que se comunique con el protocolo spi y esta también sea capaz de enviar datos a los demás protocolos, debe tener las siguientes especificaciones.
+Memoria Se debe usar una memoria que se comunique con el protocolo spi y esta también sea capaz de enviar datos a los demás protocolos, debe tener las siguientes especificaciones.
 
 tener una entrada en paralelo de 8 bit, la cual debe ser enviada por el protocolo de comunicación spi, este dato debe ser comparado, ya que es el que se utiliza para informar si el acelerómetro esta en movimiento.
 tener una salida, la cual de una señal que alerte si el acelerómetro a tenido movimientos no normales que puedan ser señal de inseguridad.
 
-\subsection{Descripción}
+##Descripción
 El periférico inicia la comunicación escribiendo en el acelerómetro 
 
-\section{Protocolo de comunicacion SPI}
+##Protocolo de comunicacion SPI
 
 En general, se realizo una maquina de estados sincrona para determinar los procesos que se realizan en tiempos especificos de cilcos de relog. Los modulos usados fueron tres: El divisor de frecuencias para establecer la frecuencia a la que la transmicion se lleva a cabo, el contador para establecer una sincronizacion de los procesos al enviar y recibir datos del acelerometro y la maquina de estados que define que se debe enviar o leer en tiempos especificos. 
 
