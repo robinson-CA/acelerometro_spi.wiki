@@ -1,3 +1,5 @@
+image::https://user-images.githubusercontent.com/31463503/61971213-257da780-afa4-11e9-93a6-6dd0bb64d7fe.png[12]
+
 Welcome to the acelerometro_spi wiki!
 
 ## Especificaciones
