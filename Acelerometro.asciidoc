@@ -1,6 +1,6 @@
 Welcome to the acelerometro_spi wiki!
 
-**Especificaciones
+##Especificaciones
 
 Se desea crear un protocolo de comunicación que sea capaz de comunicarse con un acelerómetro, para esto las siguientes especificaciones.
 
