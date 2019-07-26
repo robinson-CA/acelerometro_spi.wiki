@@ -78,7 +78,7 @@ Este estado en flanco de subida, se realiza para leer los datos que llegan de mi
 
 ## Diagrama
 
-![12](https://github.com/robinson-CA/acelerometro_spi/issues/1)
+![1](https://user-images.githubusercontent.com/31463503/61970621-cff4cb00-afa2-11e9-9d1a-d3a0e7a3d4e4.png)
 
 \begin{figure}[H]
 
