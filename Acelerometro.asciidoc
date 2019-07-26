@@ -72,11 +72,13 @@ Cuando se completa la lectura de MISO, se cambia al estado de carga donde el reg
 
 Los siguientes estadosse realizan en flanco de subida:
 
-###MI-sh
+### MI-sh
 
 Este estado en flanco de subida, se realiza para leer los datos que llegan de miso(del acelerometro hacia el maestro) desde el bit más significativo, hasta completar todo el registro.
-##Diagrama
 
+## Diagrama
+
+https://github.com/robinson-CA/Style-and-Template-for-Preprints-arXiv-bio-arXiv-/blob/master/d2.PNG
 \begin{figure}[H]
 
 \includegraphics[scale=0.5]{3.png}
